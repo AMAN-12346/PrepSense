@@ -433,7 +433,7 @@ export default function PrepSenseHomepage() {
           <p className='text-xl text-gray-600 mb-12'>
             Features no other exam prep platform offers
           </p>
-          
+          {/*  */}
           <div className='grid md:grid-cols-3 gap-8'>
             {uniqueFeatures.map((feature, index) => (
               <div key={index} className={`bg-gradient-to-br ${feature.bgGradient} text-black text-bold rounded-2xl p-8 hover:scale-105 transition-transform duration-300 `}>
